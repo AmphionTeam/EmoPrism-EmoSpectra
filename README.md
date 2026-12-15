@@ -7,8 +7,6 @@
 [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&labelColor=000000&logo=huggingface&logoColor=white)](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra)
 [![Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-6657CF?style=flat-square&labelColor=000000)](LICENSE)
 
-**The same words can carry different emotions.**
-
 EmoPrism describes emotion in English and Chinese speech and rates its intensity.<br>
 EmoSpectra measures emotional similarity. EmoSpectra-LLM adds speech recognition.
 
