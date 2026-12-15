@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 955 84" width="955" height="84" role="img" aria-labelledby="title">
+  <title id="title">EmoPrism &amp; EmoSpectra</title>
+  <style>
+    svg { color: #1f2328; }
+    .join { stroke: #6857d8; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f0f6fc; }
+      .join { stroke: #afa3ff; }
+    }
+  </style>
+  <g transform="translate(1 11) scale(1.28)">
+    <path d="M1.5 24 22 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M30 3 9 40H51Z" fill="#8878ff" fill-opacity=".17" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M30 6 14 37H30L38 19Z" fill="#fff" opacity=".46"/>
+    <path d="M14 37 30 32 48 37Z" fill="#8176cf" opacity=".44"/>
+    <path d="m22 16 14.6-1.4 4.1 7.3Z" fill="#9387f6"/>
+    <path d="M22 16 36.6 14.6 38 17Z" fill="#fff"/>
+    <path d="M36.2 14 71 13V37L40.9 22.2Z" fill="#f55057"/>
+    <path d="M37 15.4 71 17V37L40.9 22.2Z" fill="#ff9235"/>
+    <path d="M37.8 16.8 71 21V37L40.9 22.2Z" fill="#ffcf44"/>
+    <path d="M38.6 18.2 71 25V37L40.9 22.2Z" fill="#20bf91"/>
+    <path d="M39.4 19.6 71 29V37L40.9 22.2Z" fill="#3898ef"/>
+    <path d="M40.1 20.8 71 33V37L40.9 22.2Z" fill="#7858e5"/>
+  </g>
+  <g transform="translate(0 8)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path transform="translate(114)" stroke-width="8" d="M30 7H2V55H30M2 30H26"/>
+    <path transform="translate(157)" stroke-width="8" d="M1 55V21M1 35C1 15 26 15 26 33V55M26 35C26 15 51 15 51 33V55"/>
+    <path transform="translate(222)" stroke-width="8" d="M35 38a17 17.5 0 1 1-34 0a17 17.5 0 1 1 34 0Z"/>
+    <path transform="translate(271)" stroke-width="4.5" d="M2 55V7H17C36 7 36 36 17 36H2"/>
+    <path transform="translate(312)" stroke-width="4.5" d="M1 55V21M1 39Q1 21 17 21"/>
+    <path transform="translate(339)" stroke-width="4.5" d="M2.5 21V55M2.5 8v.5"/>
+    <path transform="translate(353)" stroke-width="4.5" d="M25 26C20 17 2 19 2 29C2 40 25 34 25 46C25 57 7 59 1 50"/>
+    <path transform="translate(389)" stroke-width="4.5" d="M1 55V21M1 35C1 15 26 15 26 33V55M26 35C26 15 51 15 51 33V55"/>
+    <path transform="translate(465)" stroke-width="4.5" class="join" d="M39 55L12 27C-7 6 30-1 25 17C23 27 1 29 1 43C1 58 22 60 31 44L39 31"/>
+    <path transform="translate(528)" stroke-width="8" d="M30 7H2V55H30M2 30H26"/>
+    <path transform="translate(571)" stroke-width="8" d="M1 55V21M1 35C1 15 26 15 26 33V55M26 35C26 15 51 15 51 33V55"/>
+    <path transform="translate(636)" stroke-width="8" d="M35 38a17 17.5 0 1 1-34 0a17 17.5 0 1 1 34 0Z"/>
+    <path transform="translate(685)" stroke-width="4.5" d="M32 14C25 2 3 5 3 18C3 34 32 24 32 42C32 58 9 60 1 48"/>
+    <path transform="translate(728)" stroke-width="4.5" d="M1 21V69M35 38a17 17.5 0 1 1-34 0a17 17.5 0 1 1 34 0Z"/>
+    <path transform="translate(773)" stroke-width="4.5" d="M1 37H33C33 15 1 14 1 38C1 55 20 61 31 50"/>
+    <path transform="translate(816)" stroke-width="4.5" d="M30 26C20 14 1 22 1 38S20 62 30 50"/>
+    <path transform="translate(856)" stroke-width="4.5" d="M7 11V45Q7 57 20 55M0 22H19"/>
+    <path transform="translate(886)" stroke-width="4.5" d="M1 55V21M1 39Q1 21 17 21"/>
+    <path transform="translate(913)" stroke-width="4.5" d="M35 21V55M35 38a17 17.5 0 1 1-34 0a17 17.5 0 1 1 34 0Z"/>
+  </g>
+</svg>

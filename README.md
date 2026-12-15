@@ -1,8 +1,22 @@
-# <img src="docs/emoprism.svg" alt="" width="62" height="38" align="absmiddle"> EmoPrism and EmoSpectra
+<div align="center">
 
-[English](README.md) | [简体中文](README_zh.md)
+# <img src="docs/wordmark.svg" width="570" alt="EmoPrism &amp; EmoSpectra">
 
-Use the three models for English and Chinese speech. [Request access to the weights on Hugging Face](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra). One manual approval covers all three models.
+**English** · [中文](README_zh.md)
+
+[![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&labelColor=000000&logo=huggingface&logoColor=white)](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra)
+[![Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-6657CF?style=flat-square&labelColor=000000)](LICENSE)
+
+**The same words can carry different emotions.**
+
+EmoPrism describes emotion in English and Chinese speech and rates its intensity.<br>
+EmoSpectra measures emotional similarity. EmoSpectra-LLM adds speech recognition.
+
+</div>
+
+## Choose a model
+
+[Request access on Hugging Face](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra). Once approved, you can download all three models.
 
 | Model | Inference tasks | Recommended device |
 |---|---|---|

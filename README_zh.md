@@ -1,8 +1,22 @@
-# <img src="docs/emoprism.svg" alt="" width="62" height="38" align="absmiddle"> EmoPrism 与 EmoSpectra
+<div align="center">
 
-[English](README.md) | [简体中文](README_zh.md)
+# <img src="docs/wordmark.svg" width="570" alt="EmoPrism &amp; EmoSpectra">
 
-三个模型均支持中英文语音。请先在 [Hugging Face](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra) 申请模型权重。人工审核通过后即可访问全部三个模型。
+[English](README.md) · **中文**
+
+[![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&labelColor=000000&logo=huggingface&logoColor=white)](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra)
+[![Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-6657CF?style=flat-square&labelColor=000000)](LICENSE)
+
+**同一句话，可以说出不同的情感。**
+
+EmoPrism 识别并描述中英文语音中的情感，判断情感强度。<br>
+EmoSpectra 衡量两段语音的情感相似度。EmoSpectra-LLM 还支持语音转写。
+
+</div>
+
+## 选择模型
+
+在 [Hugging Face](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra) 提交一次访问申请，人工审核通过后即可下载三个模型。
 
 | 模型 | 推理任务 | 推荐设备 |
 |---|---|---|
