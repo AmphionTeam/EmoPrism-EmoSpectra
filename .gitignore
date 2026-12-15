@@ -1,0 +1,14 @@
+exp/
+__pycache__/
+*.pyc
+*.pt
+*.log
+.pytest_cache/
+
+# Local inference environment, Hub downloads and quick-start files
+/.venv/
+/models/
+/audio/
+/clips.jsonl
+/predictions.jsonl
+/fast.jsonl

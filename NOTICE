@@ -1,0 +1,19 @@
+EmoPrism and EmoSpectra
+Copyright 2026 The EmoPrism and EmoSpectra Authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project builds on the following works, each under its own license:
+
+- Qwen3-4B-Instruct-2507 (Qwen team, Alibaba Cloud), Apache License 2.0. The released weights are a fine-tuned
+  derivative of this model.
+- Qwen3-Omni-30B-A3B-Instruct audio encoder (Qwen team, Alibaba Cloud), Apache License 2.0. The released weights
+  contain a fine-tuned derivative of this encoder.
+- Hugging Face Transformers, Apache License 2.0. The inference modules adapt
+  Qwen3OmniMoeAudioEncoder.forward from transformers 4.57.6.
+- Qwen3-ASR-0.6B audio encoder (Qwen team, Alibaba Cloud), Apache License 2.0. The released EmoSpectra weights
+  contain a fine-tuned derivative of this encoder. The qwen-asr package is also licensed under Apache 2.0.
+  EmoSpectra-LLM-1.7B contains the EmoSpectra encoder unchanged.
+- Qwen3-1.7B (Qwen team, Alibaba Cloud), Apache License 2.0. The released EmoSpectra-LLM-1.7B weights are a
+  fine-tuned derivative of this model (LoRA merged into the weights).
+- The decision heads (Choice, Score) follow the Qwen-Audio-Jev design (arXiv:2610.21614).
