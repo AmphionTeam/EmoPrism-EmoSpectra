@@ -7,6 +7,10 @@
 [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&labelColor=000000&logo=huggingface&logoColor=white)](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra)
 [![Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-6657CF?style=flat-square&labelColor=000000)](LICENSE)
 
+[![Open EmoPrism-4B in Colab](https://img.shields.io/badge/Colab-EmoPrism--4B-2563EB?style=flat-square&labelColor=000000&logo=googlecolab&logoColor=F9AB00)](https://colab.research.google.com/github/AmphionTeam/EmoPrism-EmoSpectra/blob/main/docs/quickstart.ipynb)
+[![Open EmoSpectra in Colab](https://img.shields.io/badge/Colab-EmoSpectra-2563EB?style=flat-square&labelColor=000000&logo=googlecolab&logoColor=F9AB00)](https://colab.research.google.com/github/AmphionTeam/EmoPrism-EmoSpectra/blob/main/docs/emospectra.ipynb)
+[![Open EmoSpectra-LLM-1.7B in Colab](https://img.shields.io/badge/Colab-EmoSpectra--LLM--1.7B-2563EB?style=flat-square&labelColor=000000&logo=googlecolab&logoColor=F9AB00)](https://colab.research.google.com/github/AmphionTeam/EmoPrism-EmoSpectra/blob/main/docs/emospectra-llm.ipynb)
+
 EmoPrism describes emotion in English and Chinese speech and rates its intensity.<br>
 EmoSpectra measures emotional similarity. EmoSpectra-LLM adds speech recognition.
 
