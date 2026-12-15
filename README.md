@@ -18,9 +18,9 @@ EmoSpectra measures emotional similarity. EmoSpectra-LLM adds speech recognition
 
 | Model | Inference tasks | Recommended device |
 |---|---|---|
-| [EmoPrism-4B](#emoprism) | Emotion category, intensity and description | 24 GB GPU with BF16 support |
-| [EmoSpectra](#emospectra) | Emotion category, embeddings and similarity | CPU, FP32 |
-| [EmoSpectra-LLM-1.7B](#emospectra-llm-17b) | Transcription, emotion category, intensity and description | 12 GB GPU with BF16 support |
+| [EmoPrism-4B](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra/tree/main/EmoPrism-4B) | Emotion category, intensity and description | 24 GB GPU with BF16 support |
+| [EmoSpectra](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra/tree/main/EmoSpectra) | Emotion category, embeddings and similarity | CPU, FP32 |
+| [EmoSpectra-LLM-1.7B](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra/tree/main/EmoSpectra-LLM-1.7B) | Transcription, emotion category, intensity and description | 12 GB GPU with BF16 support |
 
 ## Quick start
 

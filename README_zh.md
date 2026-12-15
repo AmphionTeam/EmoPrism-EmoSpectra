@@ -18,9 +18,9 @@ EmoSpectra 衡量两段语音的情感相似度。EmoSpectra-LLM 还支持语音
 
 | 模型 | 推理任务 | 推荐设备 |
 |---|---|---|
-| [EmoPrism-4B](#emoprism) | 情感分类、强度判断和描述 | 支持 BF16 的 24 GB 显卡 |
-| [EmoSpectra](#emospectra) | 情感分类、向量提取和相似度计算 | CPU，FP32 |
-| [EmoSpectra-LLM-1.7B](#emospectra-llm-17b) | 语音转写、情感分类、强度判断和描述 | 支持 BF16 的 12 GB 显卡 |
+| [EmoPrism-4B](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra/tree/main/EmoPrism-4B) | 情感分类、强度判断和描述 | 支持 BF16 的 24 GB 显卡 |
+| [EmoSpectra](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra/tree/main/EmoSpectra) | 情感分类、向量提取和相似度计算 | CPU，FP32 |
+| [EmoSpectra-LLM-1.7B](https://huggingface.co/WaterDropjack/EmoPrism-EmoSpectra/tree/main/EmoSpectra-LLM-1.7B) | 语音转写、情感分类、强度判断和描述 | 支持 BF16 的 12 GB 显卡 |
 
 ## 快速开始
 
